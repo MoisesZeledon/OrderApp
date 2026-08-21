@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="OrderApp.Api/OrderApp.Api.csproj" />
+  <Project Path="OrderApp.Business/OrderApp.Business.csproj" />
+  <Project Path="OrderApp.Domain/OrderApp.Domain.csproj" />
+  <Project Path="OrderApp.Infraestructure/OrderApp.Infraestructure.csproj" />
+</Solution>

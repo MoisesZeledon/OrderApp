@@ -1,0 +1,15 @@
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\bin\Debug\net5.0\OrderApp.Business.deps.json
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\bin\Debug\net5.0\OrderApp.Business.dll
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\bin\Debug\net5.0\OrderApp.Business.pdb
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\bin\Debug\net5.0\OrderApp.Domain.dll
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\bin\Debug\net5.0\OrderApp.Domain.pdb
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\obj\Debug\net5.0\OrderApp.Business.csproj.AssemblyReference.cache
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\obj\Debug\net5.0\OrderApp.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\obj\Debug\net5.0\OrderApp.Business.AssemblyInfoInputs.cache
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\obj\Debug\net5.0\OrderApp.Business.AssemblyInfo.cs
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\obj\Debug\net5.0\OrderApp.Business.csproj.CoreCompileInputs.cache
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\obj\Debug\net5.0\OrderApp.E341A7C2.Up2Date
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\obj\Debug\net5.0\OrderApp.Business.dll
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\obj\Debug\net5.0\refint\OrderApp.Business.dll
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\obj\Debug\net5.0\OrderApp.Business.pdb
+C:\Users\MOISES\Documents\Projects\OrderApp\OrderApp.Business\obj\Debug\net5.0\ref\OrderApp.Business.dll

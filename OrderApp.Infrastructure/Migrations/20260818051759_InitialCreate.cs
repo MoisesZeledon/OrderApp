@@ -1,7 +1,7 @@
 ﻿using System;
 using Microsoft.EntityFrameworkCore.Migrations;
 
-namespace OrderApp.Infraestructure.Migrations
+namespace OrderApp.Infrastructure.Migrations
 {
     public partial class InitialCreate : Migration
     {

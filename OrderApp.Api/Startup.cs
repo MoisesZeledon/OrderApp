@@ -15,8 +15,8 @@ using Microsoft.OpenApi.Models;
 using OrderApp.Business.Mapping;
 using OrderApp.Business.Services;
 using OrderApp.Domain.Interfaces;
-using OrderApp.Infraestructure.Data;
-using OrderApp.Infraestructure.Repositories;
+using OrderApp.Infrastructure.Data;
+using OrderApp.Infrastructure.Repositories;
 
 
 namespace OrderApp.Api

@@ -2,5 +2,5 @@
   <Project Path="OrderApp.Api/OrderApp.Api.csproj" />
   <Project Path="OrderApp.Business/OrderApp.Business.csproj" />
   <Project Path="OrderApp.Domain/OrderApp.Domain.csproj" />
-  <Project Path="OrderApp.Infraestructure/OrderApp.Infraestructure.csproj" />
+  <Project Path="OrderApp.Infrastructure/OrderApp.Infrastructure.csproj" />
 </Solution>

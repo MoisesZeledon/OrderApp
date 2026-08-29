@@ -10,7 +10,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\OrderApp.Infraestructure\OrderApp.Infraestructure.csproj" />
+    <ProjectReference Include="..\OrderApp.Infrastructure\OrderApp.Infrastructure.csproj" />
     <ProjectReference Include="..\OrderApp.Domain\OrderApp.Domain.csproj" />
     <ProjectReference Include="..\OrderApp.Business\OrderApp.Business.csproj" />
   </ItemGroup>

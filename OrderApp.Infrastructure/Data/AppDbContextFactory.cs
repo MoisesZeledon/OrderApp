@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Design;
 
 
-namespace OrderApp.Infraestructure.Data
+namespace OrderApp.Infrastructure.Data
 {
     public class AppDbContextFactory : IDesignTimeDbContextFactory<AppDbContext>
     {
@@ -15,7 +15,7 @@ namespace OrderApp.Infraestructure.Data
         {
             var optionsBuilder = new DbContextOptionsBuilder<AppDbContext>();
 
-            optionsBuilder.UseSqlServer("Server=(localdb)\\mssqllocaldb;Database=OrderAppDB;Trusted_Connection=true");
+            optionsBuilder.UseSqlServer("Server=(localdb)\\mssqllocaldb;Database=OrderAppDB;Trusted_Connection=true;MultipleActiveResultSets=true");
 
             return new AppDbContext(optionsBuilder.Options);
         }

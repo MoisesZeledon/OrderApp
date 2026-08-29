@@ -5,12 +5,12 @@ using System.Threading.Tasks;
 using Microsoft.EntityFrameworkCore;
 using OrderApp.Domain.Entities;
 using OrderApp.Domain.Interfaces;
-using OrderApp.Infraestructure.Data;
+using OrderApp.Infrastructure.Data;
 
 
 
 
-namespace OrderApp.Infraestructure.Repositories
+namespace OrderApp.Infrastructure.Repositories
 {
     public class OrderRepository : IOrderRepository
     {

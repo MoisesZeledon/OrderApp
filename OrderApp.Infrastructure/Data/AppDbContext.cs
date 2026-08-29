@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using OrderApp.Domain.Entities;
 
-namespace OrderApp.Infraestructure.Data
+namespace OrderApp.Infrastructure.Data
 {
 public class AppDbContext : DbContext
 {
